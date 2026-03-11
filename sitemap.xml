@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  sitemap.xml for goldex.today
+  Real-time gold price tracking platform — Egyptian Arabic market
+  Generated: 2026-03-11
+
+  URL taxonomy maps directly to top 5 trending Egyptian Arabic keywords:
+    1. سعر الذهب اليوم عيار 21 الآن مباشر       → /gold-price-21-karat/live
+    2. سعر الذهب اليوم عيار 21 الآن 2026        → /gold-price-21-karat/2026
+    3. سعر الذهب اليوم عيار 21 الآن مباشر 2026  → /gold-price-21-karat/live-2026
+    4. سعر الذهب اليوم عيار 21 الآن مباشر مصر   → /egypt/gold-price-21-karat/live
+    5. سعر الذهب اليوم عيار 21 الآن             → /gold-price-21-karat/today
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <!-- ================================================================
+       TIER 1 — HOMEPAGE
+       Priority 1.0 | Aggregates all live gold price data for Egypt
+       ================================================================ -->
+  <url>
+    <loc>https://goldex.today/</loc>
+    <lastmod>2026-03-11</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- ================================================================
+       TIER 2 — KARAT 21 HUB & PRIMARY KEYWORD TARGETS
+       21-karat is the dominant gold standard in Egyptian jewelry market
+       These pages directly target all 5 primary keywords
+       ================================================================ -->
+
+  <!-- Karat 21 category hub — consolidates link equity for sub-pages -->
+  <url>
+    <loc>https://goldex.today/gold-price-21-karat/</loc>
+    <lastmod>2026-03-11</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- Keyword 1: سعر الذهب اليوم عيار 21 الآن مباشر
+       "live" slug = مباشر (live/direct broadcast)
+       changefreq: always — gold prices update continuously -->
+  <url>
+    <loc>https://goldex.today/gold-price-21-karat/live</loc>
+    <lastmod>2026-03-11</lastmod>
+    <changefreq>always</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Keyword 3: سعر الذهب اليوم عيار 21 الآن مباشر 2026
+       "live-2026" compound slug captures both مباشر and year modifier
+       Dedicated path ensures Google indexes as distinct resource (not canonicalized) -->
+  <url>
+    <loc>https://goldex.today/gold-price-21-karat/live-2026</loc>
+    <lastmod>2026-03-11</lastmod>
+    <changefreq>always</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Keyword 2: سعر الذهب اليوم عيار 21 الآن 2026
+       Year-specific page — targets users anchoring to 2026 annual data
+       changefreq: daily — updates once per Cairo gold market session -->
+  <url>
+    <loc>https://goldex.today/gold-price-21-karat/2026</loc>
+    <lastmod>2026-03-11</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Keyword 5: سعر الذهب اليوم عيار 21 الآن
+       Base query — current day price without year or geo modifier
+       "today" slug = الآن (now/today) -->
+  <url>
+    <loc>https://goldex.today/gold-price-21-karat/today</loc>
+    <lastmod>2026-03-11</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Keyword 4: سعر الذهب اليوم عيار 21 الآن مباشر مصر
+       /egypt/ prefix = مصر (Egypt) — geo-targeted URL
+       Combined with hreflang="ar-EG" on page = stacked geo-signal for Egyptian SERPs -->
+  <url>
+    <loc>https://goldex.today/egypt/gold-price-21-karat/live</loc>
+    <lastmod>2026-03-11</lastmod>
+    <changefreq>always</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- ================================================================
+       TIER 3A — EGYPT GEO HUB
+       Targets Egyptian Arabic market; anchors geo-specific sub-pages
+       ================================================================ -->
+
+  <url>
+    <loc>https://goldex.today/egypt/</loc>
+    <lastmod>2026-03-11</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.75</priority>
+  </url>
+
+  <!-- Egypt + Karat 18 live — geo-scalability for 18K market segment -->
+  <url>
+    <loc>https://goldex.today/egypt/gold-price-18-karat/live</loc>
+    <lastmod>2026-03-11</lastmod>
+    <changefreq>always</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Egypt + Karat 24 live — geo-scalability for investment gold segment -->
+  <url>
+    <loc>https://goldex.today/egypt/gold-price-24-karat/live</loc>
+    <lastmod>2026-03-11</lastmod>
+    <changefreq>always</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- ================================================================
+       TIER 3B — KARAT 18 PAGES
+       18-karat has significant search volume in Egypt (affordable jewelry)
+       Scalability: mirrors Karat 21 structure for future growth
+       ================================================================ -->
+
+  <url>
+    <loc>https://goldex.today/gold-price-18-karat/</loc>
+    <lastmod>2026-03-11</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://goldex.today/gold-price-18-karat/live</loc>
+    <lastmod>2026-03-11</lastmod>
+    <changefreq>always</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://goldex.today/gold-price-18-karat/today</loc>
+    <lastmod>2026-03-11</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.65</priority>
+  </url>
+
+  <!-- ================================================================
+       TIER 3C — KARAT 24 PAGES
+       24-karat targets investment gold buyers and bullion traders
+       Scalability: mirrors Karat 21 structure for future growth
+       ================================================================ -->
+
+  <url>
+    <loc>https://goldex.today/gold-price-24-karat/</loc>
+    <lastmod>2026-03-11</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://goldex.today/gold-price-24-karat/live</loc>
+    <lastmod>2026-03-11</lastmod>
+    <changefreq>always</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://goldex.today/gold-price-24-karat/today</loc>
+    <lastmod>2026-03-11</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.65</priority>
+  </url>
+
+  <!-- ================================================================
+       TIER 4 — SUPPORTING CONTENT
+       Builds topical authority (E-E-A-T signal) per Google quality guidelines
+       Indirectly lifts rankings for all gold price pages on the domain
+       ================================================================ -->
+
+  <!-- Historical data — demonstrates domain expertise; supports long-tail queries -->
+  <url>
+    <loc>https://goldex.today/gold-price-history/</loc>
+    <lastmod>2026-03-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- About page — E-E-A-T entity signal; required for Google quality review -->
+  <url>
+    <loc>https://goldex.today/about</loc>
+    <lastmod>2026-03-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+</urlset>

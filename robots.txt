@@ -1,0 +1,15 @@
+# robots.txt for goldex.today
+# Real-time gold price tracking platform — Egyptian Arabic market
+# Generated: 2026-03-11
+
+User-agent: *
+Allow: /
+
+# Block admin CMS interface from indexing
+Disallow: /admin/
+
+# Block Netlify internal endpoints
+Disallow: /.netlify/
+
+# Sitemap declaration — enables automatic discovery by all major crawlers
+Sitemap: https://goldex.today/sitemap.xml
